@@ -1,0 +1,10 @@
+{
+  "name": "p2p-hyperbee-tcp-registry",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "hypercore": "^10.0.0",
+    "hyperbee": "^2.0.0"
+  }
+}
+
